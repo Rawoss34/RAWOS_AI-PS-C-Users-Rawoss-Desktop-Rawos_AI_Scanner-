@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>RAWOS AI</title>
+
+<style>
+
+body{
+    background:#111827;
+    color:white;
+    font-family:Arial;
+    margin:40px;
+}
+
+h1{
+    color:#22c55e;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#22c55e;
+    color:black;
+    padding:15px;
+}
+
+td{
+    border:1px solid #333;
+    padding:12px;
+    text-align:center;
+}
+
+tr:hover{
+    background:#1f2937;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🚀 RAWOS AI</h1>
+
+<h2>Canlı Hisse Tarama</h2>
+
+<table>
+
+<tr>
+
+<th>Hisse</th>
+<th>Puan</th>
+<th>RSI</th>
+<th>Sinyal</th>
+
+</tr>
+
+{% for hisse in veriler %}
+
+<tr>
+
+<td>{{ hisse.hisse }}</td>
+<td>{{ hisse.puan }}</td>
+<td>{{ hisse.rsi }}</td>
+<td>{{ hisse.sinyal }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
